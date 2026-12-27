@@ -1,5 +1,5 @@
 // Works without internet after the first visit. The build replaces the version, so an update replaces every file together.
-const CACHE = "counter-check-31ec8bcbaa9e";
+const CACHE = "counter-check-1e6f44072a9a";
 const FILES = ["./", "index.html", "app.js", "app.css", "icon.svg", "manifest.webmanifest"];
 self.addEventListener("install", (event) => event.waitUntil(caches.open(CACHE)
   .then((cache) => cache.addAll(FILES.map((file) => new Request(file, { cache: "reload" })))).then(() => self.skipWaiting())));
